@@ -1,0 +1,2 @@
+# Cloudflare Pages redirects. Extensionless URLs are served automatically.
+# Add rules below as needed, for example: /old-path /new-path 301
